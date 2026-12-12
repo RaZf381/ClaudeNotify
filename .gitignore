@@ -1,0 +1,44 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+
+# Test coverage
+coverage/
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Local env files (this project uses none, but never commit one by accident)
+.env
+.env.*
+
+# ClaudeNotify local artifacts
+*.log
+*.tmp.*
+*.replace.*
+*.old
+*.bak
+*.backup
+*.backup.*
+*.claulenotify_backup_*
+.stage.*
+
+# Local Claude Code settings and generated backups (never commit user configuration)
+/settings.json
+/settings.local.json
+/settings.json.*
+/.claude/
+
+# Per-machine configuration and temporary test output
+*.user
+*.local
+*.test-output
+coverage/

@@ -1,0 +1,29 @@
+{
+  "name": "claulenotify",
+  "version": "1.0.0",
+  "description": "Native Windows desktop notifications for Claude Code events",
+  "main": "src/cli.js",
+  "bin": {
+    "claulenotify": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node tests/test_notification_engine.js",
+    "notify": "node src/cli.js notify"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "notification",
+    "desktop",
+    "toast",
+    "windows"
+  ],
+  "author": "Rehan Zafar",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
